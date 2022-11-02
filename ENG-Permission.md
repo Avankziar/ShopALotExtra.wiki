@@ -15,8 +15,6 @@ Also note that certain permissions end with a "." (dot) end. This permission the
 All permission paths in the commands.yml start with "Bypass." or a "count."
 
 With a &lt;number&gt; means whole numbers (1 or 2 or 42).<br>
-With &lt;AccountType&gt; all [account types]() are meant in lower case.<br>
-With &lt;AccountCategory&gt; all [AccountCategory]() are meant in lower case.
 
 |Path|Permission|Description|
 |----------|----------|----------|
