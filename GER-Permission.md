@@ -15,8 +15,6 @@ Bedenkt auch, dass Bestimmte Permission mit einem "." (Punkt) enden. Diese Permi
 Alle Permissionpfade in der commands.yml starten mit "Bypass." oder einem "Count."
 
 Mit einer &lt;Zahl&gt; sind ganze Zahlen (1 oder 2 oder 42) gemeint.<br>
-Mit &lt;AccountType&gt; sind alle [Account Typen]() gemeint in Kleinschreibung.<br>
-Mit &lt;AccountCategory&gt; sind alle [AccountCategory]() gemeint in Kleinschreibung.
 
 |Pfad|Permission|Beschreibung|
 |----------|----------|----------|
