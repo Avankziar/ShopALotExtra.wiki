@@ -13,7 +13,7 @@ If a slot of a button wants to be changed, it looks like this:
 
 to
 
-'8th':
+'8':
   //xxx
 ```
 Thus, the slot was moved from 6 to 8. Note that buttons can be overloaded here if there are several buttons in one slot in the same GUI.
