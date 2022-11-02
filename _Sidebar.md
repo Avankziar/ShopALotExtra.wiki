@@ -7,3 +7,5 @@ Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 Yamls (plugin.yml etc.) [[ENG|ENG-Yamls]] [[GER|GER-Yamls]]<br>
 * Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
 * Guis [[ENG|ENG-Guis]] [[GER|GER-Guis]]
+
+Shop [[ENG|ENG-Shop]] [[GER|GER-Shop]]
