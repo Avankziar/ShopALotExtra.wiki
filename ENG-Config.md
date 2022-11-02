@@ -1,4 +1,4 @@
-# config
+# Config
 ```
 useIFHAdministration: true #Use of IFH administration. Above that it gets Servername, Mysql and Language ProviderPlugin can be RootAdministration.
 IFHAdministrationPath: sale #From which path it fetches MySQL.
