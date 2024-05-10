@@ -14,10 +14,5 @@ Der Shop ist nun errichtet aber noch nicht bereit. Denn er verlangt nach einem I
 Um Items hinzugeben, so könnt ihr mit dem Item des Shops in der Hand, Rechtsklick für 1 Itemstack oder Shift-Rechtsklick für alle Items in eurem Inventar, auf das Schild klicken.
 Um Items aus dem Shop zu holen, mit der leeren Hand, Linksklick für ein Itemstack oder Shift-Linksklick für alle Items im Shop, bis eurer Inventar voll ist, auf das Schild machen.
 
-# ASH mit dem Shop verbinden
-Wenn Ihr ein Lagersystem des Plugins ASH mit einem Shop verbinden wollt, so geht auf die MeisterEinstellung. Dort auf den Button ASH-LagerID eingeben. Dort gebt ihr eurer VerteilerkistenID ein. Solange Ihr Eigentümer des Lagers seit, wird das gespeichert.<br>
-Ab jetzt wird, wenn der Shop unter 10% verfügbaren Items fällt, versuchen 50% des Shoplagerraums aufzufüllen, sodass er dann bei 50% bis 60% ankommt.
-Sollte der Shop über 90% kommen, wird er versuchen 50% der verfügbaren Items in die Lagerkisten des Lagersystem zu füllen, sodass der Shoplagerraum bei 40% bis 50% steht.
-
 # ItemHologram
 Sobald Ihr das ItemHologram als Shopverwalter eingestellt habt, kann nun jeder Spieler mit einem Linksklick auf euren Shop ein Hologram erzeugen, was ein paar Sekunden stehen bleibt. (Als Shopverwalter müsst Ihr auf euren eigenen Shops ein Item in die Hand nehmen, was verschieden vom ShopItem ist und dann Linksklick machen).
