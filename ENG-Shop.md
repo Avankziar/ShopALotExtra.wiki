@@ -2,7 +2,7 @@ The shops in SaLE can do a lot. Most of it is shown in the guis themselves. It w
 
 # Installation
 But before that it is interesting to know how to set up this system for the players.<br>
-After you have put the plugin on the desired server and restarted it, you can now go to the config.yml and set the MySQL. Danger! The plugin only works with an [InterfaceHub](https://www.spigotmc.org/resources/interfacehub.101648/) economic plugin. E.g. [AdvancedEconomyPlus](https://www.spigotmc.org/resources/advanced-economy-plus.79828/). A vault based system is NOT supported.<br>
+After you have put the plugin on the desired server and restarted it, you can now go to the config.yml and set the MySQL. Danger! The plugin only works with an [InterfaceHub](https://www.spigotmc.org/resources/interfacehub.101648/) economic plugin. E.g. [AdvancedEconomyPlus](https://www.spigotmc.org/resources/advanced-economy-plus.79828/).<br>
 Now that everything in the config.yml has been set to your satisfaction, you restart again.<br>
 The server is now ready for settings.<br>
 Now you read through the commands in the commands.yml and take out the permission or set them all to your desired permission. You then give this to the players/team members as you need them. After that, look at the Bypass and CountPermission at the top of the commands.yml.<br>
